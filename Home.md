@@ -9,7 +9,7 @@ Application for managing Orders. Built with JavaFX. Data are stored in an embedd
 -----
 
 
-<img alt="OOP-Order List" src="https://github.com/Michael-Beno/OOP-Store/images/oop-ordelist/create-new-product.JPG" width="33%" >
+<img alt="OOP-Order List" src="https://github.com/Michael-Beno/OOP-Store/blob/main/images/create-new-product.JPG" width="33%" >
 <img alt="OOP-Order List" src="https://strategix.myqnapcloud.com/images/oop-ordelist/search.JPG" width="33%" >
 <img alt="OOP-Order List" src="https://strategix.myqnapcloud.com/images/oop-ordelist/display-all.JPG" width="33%" >
 <img alt="OOP-Order List" src="https://strategix.myqnapcloud.com/images/oop-ordelist/order-product.JPG" width="33%" >
