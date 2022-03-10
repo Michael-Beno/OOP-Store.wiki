@@ -9,8 +9,8 @@ Application for managing Orders. Built with JavaFX. Data are stored in an embedd
 -----
 
 
-<img alt="OOP-Order List" src="https://github.com/Michael-Beno/OOP-Store/blob/main/images/create-new-product.JPG" width="33%" >
-<img alt="OOP-Order List" src="https://strategix.myqnapcloud.com/images/oop-ordelist/search.JPG" width="33%" >
-<img alt="OOP-Order List" src="https://strategix.myqnapcloud.com/images/oop-ordelist/display-all.JPG" width="33%" >
-<img alt="OOP-Order List" src="https://strategix.myqnapcloud.com/images/oop-ordelist/order-product.JPG" width="33%" >
-<img alt="OOP-Order List" src="https://strategix.myqnapcloud.com/images/oop-ordelist/display-all-orders.JPG" width="33%" >
+<img alt="OOP-Order List" src="https://github.com/Michael-Beno/OOP-Store/blob/main/images/Create%20New%20Product.JPG" width="33%" >
+<img alt="OOP-Order List" src="https://github.com/Michael-Beno/OOP-Store/blob/main/images/Search.JPG" width="33%" >
+<img alt="OOP-Order List" src="https://github.com/Michael-Beno/OOP-Store/blob/main/images/Display%20All.JPG" width="33%" >
+<img alt="OOP-Order List" src="https://github.com/Michael-Beno/OOP-Store/blob/main/images/Order%20Product.JPG" width="33%" >
+<img alt="OOP-Order List" src="https://github.com/Michael-Beno/OOP-Store/blob/main/images/Display%20All%20Orders.JPG" width="33%" >
